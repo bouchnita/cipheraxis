@@ -1,0 +1,242 @@
+@import "tailwindcss";
+
+:root {
+  /* Core surfaces (LIGHT) */
+  --background: #f7f9fb;
+  --foreground: #0f172a;
+
+  --surface: #ffffff;
+  --surface-muted: #e8eef3;
+
+  /* A distinct light card tint so text never floats on pure white */
+  --surface-dark: #eef3f6;
+
+  --border-dark: #bcc8d1;
+  --surface-border: #bcc8d1;
+
+  /* Text (LIGHT) */
+  --text-dim: #1f2f36;
+  --text-muted: #34424a;
+
+  /* Brand */
+  --primary: #0db9f2;
+  --primary-dark: #0a9acb;
+
+  /* Use this for text links/buttons on light backgrounds */
+  --primary-text: #0a6a8a;
+
+  /* Inputs */
+  --input-dark: #eef3f6;
+
+  /* Glass */
+  --glass-bg: rgba(255, 255, 255, 0.95);
+  --glass-border: rgba(15, 23, 42, 0.12);
+
+  --nav-bg: rgba(255, 255, 255, 0.92);
+  --nav-border: rgba(15, 23, 42, 0.12);
+
+  /* Range */
+  --range-track: #9aabb6;
+
+  /* Fonts */
+  --font-sans: "Space Grotesk", "Inter", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  --font-mono: "JetBrains Mono", "SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace;
+}
+
+.dark {
+  /* Core surfaces (DARK) */
+  --background: #101e22;
+  --foreground: #ffffff;
+
+  --surface: #182b31;
+  --surface-muted: #142228;
+  --surface-dark: #182b31;
+
+  --surface-border: #315a68;
+  --border-dark: #315a68;
+
+  /* Text (DARK) */
+  --text-dim: #90bccb;
+  --text-muted: #6b8792;
+
+  --input-dark: #182d34;
+
+  /* Brand text can be the bright cyan on dark */
+  --primary-text: #0db9f2;
+
+  /* Glass */
+  --glass-bg: rgba(26, 44, 50, 0.6);
+  --glass-border: rgba(255, 255, 255, 0.08);
+
+  /* Range */
+  --range-track: #315a68;
+
+  --nav-bg: rgba(16, 30, 35, 0.85);
+  --nav-border: rgba(255, 255, 255, 0.08);
+}
+
+@theme inline {
+  --color-primary: var(--primary);
+  --color-primary-dark: var(--primary-dark);
+  --color-primary-text: var(--primary-text);
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+
+  --color-background-dark: var(--background);
+  --color-background-light: var(--background);
+
+  --color-surface-dark: var(--surface-dark);
+  --color-surface-light: var(--surface);
+
+  --color-surface-border: var(--border-dark);
+
+  --color-text-dim: var(--text-dim);
+  --color-text-muted: var(--text-muted);
+
+  --color-input-dark: var(--input-dark);
+  --color-border-dark: var(--border-dark);
+
+  --shadow-glow: 0 0 20px rgba(13, 185, 242, 0.15);
+  --shadow-glow-strong: 0 0 30px rgba(13, 185, 242, 0.3);
+
+  --radius: 0.25rem;
+  --radius-lg: 0.5rem;
+  --radius-xl: 0.75rem;
+  --radius-2xl: 1rem;
+
+  --font-sans: var(--font-sans);
+  --font-mono: var(--font-mono);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+
+  /* Improves perceived clarity (especially on light backgrounds) */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: rgba(13, 185, 242, 0.2);
+  color: var(--primary-text);
+}
+
+/* Utility patterns */
+.hero-mesh {
+  background-color: var(--background);
+  background-image:
+    radial-gradient(at 0% 0%, rgba(13, 185, 242, 0.15) 0px, transparent 50%),
+    radial-gradient(at 100% 0%, rgba(13, 185, 242, 0.1) 0px, transparent 50%);
+}
+
+.mesh-dots {
+  background-image: radial-gradient(rgba(13, 185, 242, 0.2) 1px, transparent 1px);
+  background-size: 20px 20px;
+  mask-image: radial-gradient(ellipse 60% 60% at 50% 50%, #000 70%, transparent 100%);
+}
+
+.glass-panel {
+  background: var(--glass-bg);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid var(--glass-border);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.12);
+}
+
+/* Make nav glass adapt to theme instead of always being dark */
+.glass-nav {
+  background: var(--nav-bg);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--nav-border);
+}
+
+.dark .glass-nav {
+  background: var(--nav-bg);
+  border-color: var(--nav-border);
+}
+
+.carbon-texture {
+  background-image:
+    radial-gradient(circle at 1px 1px, rgba(255, 255, 255, 0.08) 1px, transparent 0);
+  background-size: 6px 6px;
+}
+
+.range-thumb::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  height: 20px;
+  width: 20px;
+  border-radius: 50%;
+  background: var(--primary);
+  cursor: pointer;
+  margin-top: -8px;
+  box-shadow: 0 0 10px rgba(13, 185, 242, 0.5);
+  transition: transform 0.1s ease;
+}
+
+.range-thumb::-webkit-slider-thumb:hover {
+  transform: scale(1.15);
+}
+
+.range-thumb::-webkit-slider-runnable-track {
+  width: 100%;
+  height: 4px;
+  cursor: pointer;
+  background: var(--range-track);
+  border-radius: 2px;
+}
+
+.range-thumb::-moz-range-thumb {
+  height: 20px;
+  width: 20px;
+  border-radius: 999px;
+  background: var(--primary);
+  border: none;
+  box-shadow: 0 0 10px rgba(13, 185, 242, 0.5);
+}
+
+.range-thumb::-moz-range-track {
+  height: 4px;
+  background: var(--range-track);
+  border-radius: 999px;
+}
+
+/* Scrollbar (LIGHT default) */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--surface-muted);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--surface-border);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #315a68;
+}
+
+/* Scrollbar (DARK override) */
+.dark ::-webkit-scrollbar-track {
+  background: #101e22;
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background: #315a68;
+}
+
+.dark ::-webkit-scrollbar-thumb:hover {
+  background: var(--primary);
+}

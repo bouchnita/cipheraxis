@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Red Team Engagements - RedOpSec</title>
+<!-- Google Fonts: Inter -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS with Plugins -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Theme Configuration -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#0db9f2",
+                        "background-light": "#f5f8f8",
+                        "background-dark": "#101e22",
+                        "surface-dark": "#18262b",
+                        "border-dark": "#223f49",
+                        "text-secondary": "#90bccb",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"],
+                        "body": ["Inter", "sans-serif"],
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "2xl": "1rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-white overflow-x-hidden font-display">
+<!-- TopNavBar -->
+<header class="sticky top-0 z-50 w-full border-b border-gray-200 dark:border-border-dark bg-white/90 dark:bg-background-dark/90 backdrop-blur-md">
+<div class="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
+<div class="flex items-center gap-4">
+<div class="flex size-8 items-center justify-center rounded bg-primary/10 text-primary">
+<span class="material-symbols-outlined">security</span>
+</div>
+<h2 class="text-lg font-bold leading-tight tracking-tight text-slate-900 dark:text-white">RedOpSec</h2>
+</div>
+<nav class="hidden md:flex flex-1 justify-end gap-8 items-center">
+<div class="flex gap-6">
+<a class="text-sm font-medium text-slate-600 hover:text-primary dark:text-text-secondary dark:hover:text-white transition-colors" href="#">Services</a>
+<a class="text-sm font-medium text-slate-900 dark:text-white" href="#">Red Teaming</a>
+<a class="text-sm font-medium text-slate-600 hover:text-primary dark:text-text-secondary dark:hover:text-white transition-colors" href="#">Compliance</a>
+<a class="text-sm font-medium text-slate-600 hover:text-primary dark:text-text-secondary dark:hover:text-white transition-colors" href="#">About Us</a>
+</div>
+<button class="flex h-9 items-center justify-center rounded-lg bg-primary px-4 text-sm font-bold text-background-dark shadow-lg shadow-primary/20 transition-all hover:bg-primary/90 hover:shadow-primary/40">
+<span class="truncate">Client Portal</span>
+</button>
+</nav>
+<!-- Mobile Menu Icon (Placeholder) -->
+<button class="flex md:hidden items-center justify-center text-slate-500 dark:text-white">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</header>
+<!-- HeroSection -->
+<section class="relative flex min-h-[85vh] w-full flex-col justify-center overflow-hidden">
+<!-- Background Image with Overlay -->
+<div class="absolute inset-0 z-0">
+<img alt="Abstract digital network visualization with blue data streams" class="h-full w-full object-cover opacity-20" data-alt="Abstract digital network visualization with blue data streams" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA7IX5J-PCmd53fzXtrvpwe-hx-GAM-qEr0o_PlXVHwBXkencqIBMBiNys3QzNkLMr2eCQTFQUkKaLV8SFsCgB59kTMxBSjAb-LQAqqf7MxkKAZwP9yTRiNtSeQF_fKYkwRsncjT3gQGVFaRNaVE1Pa-Hqwg2VxO4qubN80HjtQUGz31VLnlH3cMqzOomOcL7HotXD6g9ci3m-IbUi7AouQ3pnd0Hr9ufekaozwZnGcdAnQ2-thLHGSHM0SnXMxeaCvZb2miQnvOhc"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background-dark via-background-dark/80 to-transparent"></div>
+</div>
+<div class="relative z-10 mx-auto w-full max-w-7xl px-4 py-20 sm:px-6 lg:px-8">
+<div class="flex max-w-3xl flex-col gap-6">
+<div class="inline-flex w-fit items-center gap-2 rounded-full border border-primary/30 bg-primary/10 px-3 py-1 text-xs font-medium text-primary backdrop-blur-sm">
+<span class="relative flex h-2 w-2">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2 w-2 bg-primary"></span>
+</span>
+                    Now accepting Q4 engagements
+                </div>
+<h1 class="text-5xl font-black leading-[1.1] tracking-tight text-white sm:text-6xl lg:text-7xl">
+                    Elite Red Team <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-blue-400">Operations</span>
+</h1>
+<p class="text-lg font-light leading-relaxed text-gray-300 sm:text-xl max-w-2xl">
+                    Authorized adversary emulation to test your defenses against real-world threats. From reconnaissance to objective completion, we expose vulnerabilities before attackers do.
+                </p>
+<div class="mt-4 flex flex-wrap gap-4">
+<button class="flex h-12 min-w-[160px] items-center justify-center rounded-lg bg-primary px-6 text-base font-bold text-background-dark shadow-xl shadow-primary/20 transition-all hover:scale-105 hover:bg-primary/90">
+                        Schedule Consultation
+                    </button>
+<button class="flex h-12 min-w-[160px] items-center justify-center rounded-lg border border-border-dark bg-surface-dark/50 px-6 text-base font-bold text-white backdrop-blur-sm transition-all hover:bg-surface-dark hover:border-primary/50">
+                        View Methodology
+                    </button>
+</div>
+<!-- Trust indicators -->
+<div class="mt-8 flex items-center gap-6 text-gray-400">
+<span class="text-xs uppercase tracking-widest font-semibold">Compliance Ready:</span>
+<div class="flex gap-4">
+<div class="flex items-center gap-1"><span class="material-symbols-outlined text-base">verified_user</span> ISO 27001</div>
+<div class="flex items-center gap-1"><span class="material-symbols-outlined text-base">security</span> SOC 2 Type II</div>
+<div class="flex items-center gap-1"><span class="material-symbols-outlined text-base">policy</span> GDPR</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Timeline / Attack Lifecycle -->
+<section class="relative w-full bg-background-light dark:bg-background-dark py-24">
+<div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+<div class="mb-16">
+<h2 class="text-3xl font-bold leading-tight tracking-tight text-slate-900 dark:text-white sm:text-4xl">The Attack Lifecycle</h2>
+<p class="mt-4 max-w-2xl text-slate-600 dark:text-text-secondary">
+                    Our Red Team follows a structured cyber kill chain, mirroring the tactics, techniques, and procedures (TTPs) of sophisticated threat actors.
+                </p>
+</div>
+<div class="relative grid grid-cols-[40px_1fr] gap-x-6 sm:gap-x-12">
+<!-- Vertical Line -->
+<div class="absolute left-[19px] top-4 bottom-4 w-[2px] bg-gradient-to-b from-primary/80 via-primary/40 to-transparent"></div>
+<!-- Phase 1 -->
+<div class="relative flex flex-col items-center pt-2">
+<div class="z-10 flex size-10 items-center justify-center rounded-full border-2 border-primary bg-background-dark text-primary shadow-[0_0_15px_rgba(13,185,242,0.5)]">
+<span class="material-symbols-outlined">travel_explore</span>
+</div>
+</div>
+<div class="mb-12 flex flex-col rounded-xl border border-gray-200 dark:border-border-dark bg-white dark:bg-surface-dark p-6 shadow-sm transition-all hover:border-primary/50">
+<h3 class="text-xl font-bold text-slate-900 dark:text-white">Reconnaissance</h3>
+<p class="mt-1 text-sm font-semibold text-primary">OSINT &amp; External Scanning</p>
+<p class="mt-3 text-sm leading-relaxed text-slate-600 dark:text-text-secondary">
+                        Passive and active information gathering to identify potential entry points, employee exposures, and infrastructure weaknesses without triggering alarms.
+                    </p>
+</div>
+<!-- Phase 2 -->
+<div class="relative flex flex-col items-center pt-2">
+<div class="z-10 flex size-10 items-center justify-center rounded-full border-2 border-border-dark bg-background-dark text-text-secondary">
+<span class="material-symbols-outlined">key</span>
+</div>
+</div>
+<div class="mb-12 flex flex-col rounded-xl border border-gray-200 dark:border-border-dark bg-white dark:bg-surface-dark p-6 shadow-sm transition-all hover:border-primary/50">
+<h3 class="text-xl font-bold text-slate-900 dark:text-white">Initial Access</h3>
+<p class="mt-1 text-sm font-semibold text-primary">Phishing &amp; Exploitation</p>
+<p class="mt-3 text-sm leading-relaxed text-slate-600 dark:text-text-secondary">
+                        Gaining a foothold through targeted spear-phishing campaigns, credential spraying, or exploiting unpatched perimeter services.
+                    </p>
+</div>
+<!-- Phase 3 -->
+<div class="relative flex flex-col items-center pt-2">
+<div class="z-10 flex size-10 items-center justify-center rounded-full border-2 border-border-dark bg-background-dark text-text-secondary">
+<span class="material-symbols-outlined">admin_panel_settings</span>
+</div>
+</div>
+<div class="mb-12 flex flex-col rounded-xl border border-gray-200 dark:border-border-dark bg-white dark:bg-surface-dark p-6 shadow-sm transition-all hover:border-primary/50">
+<h3 class="text-xl font-bold text-slate-900 dark:text-white">Privilege Escalation</h3>
+<p class="mt-1 text-sm font-semibold text-primary">Local Admin &amp; Credential Dumping</p>
+<p class="mt-3 text-sm leading-relaxed text-slate-600 dark:text-text-secondary">
+                        Elevating rights from a standard user to system administrator to gain control over the compromised asset and prepare for lateral movement.
+                    </p>
+</div>
+<!-- Phase 4 -->
+<div class="relative flex flex-col items-center pt-2">
+<div class="z-10 flex size-10 items-center justify-center rounded-full border-2 border-border-dark bg-background-dark text-text-secondary">
+<span class="material-symbols-outlined">hub</span>
+</div>
+</div>
+<div class="mb-12 flex flex-col rounded-xl border border-gray-200 dark:border-border-dark bg-white dark:bg-surface-dark p-6 shadow-sm transition-all hover:border-primary/50">
+<h3 class="text-xl font-bold text-slate-900 dark:text-white">Lateral Movement</h3>
+<p class="mt-1 text-sm font-semibold text-primary">Network Pivoting &amp; Objective Completion</p>
+<p class="mt-3 text-sm leading-relaxed text-slate-600 dark:text-text-secondary">
+                        Moving silently across the network to access critical assets, databases, or domain controllers, demonstrating the impact of a full breach.
+                    </p>
+</div>
+<!-- Phase 5 -->
+<div class="relative flex flex-col items-center pt-2">
+<div class="z-10 flex size-10 items-center justify-center rounded-full border-2 border-green-500 bg-background-dark text-green-500">
+<span class="material-symbols-outlined">analytics</span>
+</div>
+</div>
+<div class="flex flex-col rounded-xl border border-gray-200 dark:border-border-dark bg-white dark:bg-surface-dark p-6 shadow-sm transition-all hover:border-green-500/50">
+<h3 class="text-xl font-bold text-slate-900 dark:text-white">Detection &amp; Feedback</h3>
+<p class="mt-1 text-sm font-semibold text-green-500">Reporting &amp; Remediation Advice</p>
+<p class="mt-3 text-sm leading-relaxed text-slate-600 dark:text-text-secondary">
+                        Detailed breakdown of what was detected vs. missed. We provide a comprehensive report with actionable remediation steps for your Blue Team.
+                    </p>
+</div>
+</div>
+</div>
+</section>
+<!-- FeatureSection (ROE) -->
+<section class="bg-surface-dark border-y border-border-dark py-20">
+<div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+<div class="grid lg:grid-cols-2 gap-12 items-start">
+<div class="flex flex-col gap-6">
+<h2 class="text-3xl font-black leading-tight tracking-tight text-white sm:text-4xl">
+                        Rules of Engagement (ROE)
+                    </h2>
+<p class="text-lg text-text-secondary">
+                        We operate under strict legal frameworks and mandatory authorization protocols to ensure safety and business continuity. Trust is our currency.
+                    </p>
+<div class="mt-4 p-4 rounded-lg bg-primary/10 border border-primary/20">
+<div class="flex gap-3">
+<span class="material-symbols-outlined text-primary">warning</span>
+<p class="text-sm text-gray-300">
+<strong>Mandatory Authorization:</strong> No engagement begins without a signed Letter of Authorization (LOA) and predefined communication channels.
+                             </p>
+</div>
+</div>
+</div>
+<div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-1 xl:grid-cols-2">
+<!-- ROE Card 1 -->
+<div class="group flex flex-col gap-3 rounded-lg border border-border-dark bg-background-dark p-5 transition-colors hover:border-primary/50">
+<div class="flex h-10 w-10 items-center justify-center rounded bg-primary/10 text-primary group-hover:bg-primary group-hover:text-background-dark transition-colors">
+<span class="material-symbols-outlined">gavel</span>
+</div>
+<div>
+<h3 class="text-base font-bold text-white">Authorized Access</h3>
+<p class="mt-1 text-sm text-text-secondary">Strict adherence to signed legal authorization letters and liability protections.</p>
+</div>
+</div>
+<!-- ROE Card 2 -->
+<div class="group flex flex-col gap-3 rounded-lg border border-border-dark bg-background-dark p-5 transition-colors hover:border-primary/50">
+<div class="flex h-10 w-10 items-center justify-center rounded bg-primary/10 text-primary group-hover:bg-primary group-hover:text-background-dark transition-colors">
+<span class="material-symbols-outlined">radar</span>
+</div>
+<div>
+<h3 class="text-base font-bold text-white">Defined Scope</h3>
+<p class="mt-1 text-sm text-text-secondary">Clear boundaries on in-scope IP ranges, domains, and prohibited assets.</p>
+</div>
+</div>
+<!-- ROE Card 3 -->
+<div class="group flex flex-col gap-3 rounded-lg border border-border-dark bg-background-dark p-5 transition-colors hover:border-primary/50">
+<div class="flex h-10 w-10 items-center justify-center rounded bg-primary/10 text-primary group-hover:bg-primary group-hover:text-background-dark transition-colors">
+<span class="material-symbols-outlined">shield_lock</span>
+</div>
+<div>
+<h3 class="text-base font-bold text-white">Safety Controls</h3>
+<p class="mt-1 text-sm text-text-secondary">Immediate kill switches and de-escalation protocols for critical incidents.</p>
+</div>
+</div>
+<!-- ROE Card 4 -->
+<div class="group flex flex-col gap-3 rounded-lg border border-border-dark bg-background-dark p-5 transition-colors hover:border-primary/50">
+<div class="flex h-10 w-10 items-center justify-center rounded bg-primary/10 text-primary group-hover:bg-primary group-hover:text-background-dark transition-colors">
+<span class="material-symbols-outlined">encrypted</span>
+</div>
+<div>
+<h3 class="text-base font-bold text-white">Data Privacy</h3>
+<p class="mt-1 text-sm text-text-secondary">Encryption of all gathered evidence and secure destruction post-engagement.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Blue Team Collaboration (Purple Teaming) -->
+<section class="py-24 bg-background-light dark:bg-background-dark">
+<div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+<div class="overflow-hidden rounded-2xl bg-slate-900 dark:bg-gradient-to-br dark:from-surface-dark dark:to-background-dark shadow-2xl border border-border-dark">
+<div class="grid lg:grid-cols-2">
+<div class="p-8 sm:p-12 lg:p-16 flex flex-col justify-center">
+<div class="mb-6 flex h-12 w-12 items-center justify-center rounded-xl bg-purple-500/10 text-purple-400">
+<span class="material-symbols-outlined text-3xl">handshake</span>
+</div>
+<h2 class="text-3xl font-bold tracking-tight text-white mb-4">
+                            Better Together: <span class="text-purple-400">Purple Teaming</span>
+</h2>
+<p class="text-lg text-text-secondary mb-8">
+                            We don't just break in; we teach you how to keep us out. Our Red Team works directly with your Blue Team to validate detection logic, tune SIEM alerts, and improve incident response times in real-time.
+                        </p>
+<ul class="space-y-4">
+<li class="flex items-start gap-3 text-gray-300">
+<span class="material-symbols-outlined text-purple-400 shrink-0">check_circle</span>
+<span>Real-time attack telemetry sharing</span>
+</li>
+<li class="flex items-start gap-3 text-gray-300">
+<span class="material-symbols-outlined text-purple-400 shrink-0">check_circle</span>
+<span>Collaborative debriefing workshops</span>
+</li>
+<li class="flex items-start gap-3 text-gray-300">
+<span class="material-symbols-outlined text-purple-400 shrink-0">check_circle</span>
+<span>Validation of existing security controls</span>
+</li>
+</ul>
+</div>
+<div class="relative min-h-[400px] lg:min-h-full bg-slate-800">
+<img alt="Data visualization dashboard showing security metrics and network traffic" class="absolute inset-0 h-full w-full object-cover opacity-80 mix-blend-overlay" data-alt="Data visualization dashboard showing security metrics and network traffic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDqvFSMQA28R3-6uoGJFOoHknCiM_eVB2XlW0PphQWvwDjmNTFxIB_0OexO7lBkvX5dGrdWRrEEbkni8qeN7rALOtILlHkW3Fbh4K7kENlqpdt19M2EOUXZYYOhHNY5u8R8jtoK2gGv_HtImcDUMoOYTrWR00IvHVXqudjnTHTnN8cDqxD5SdS69q9oGyahSPfYb9GrwaZqWmD2u9S7byMt0FAWqhwNZkEuyZteKIGSOg3ziugE5lNgit2JEffhSgiaACgDM9M4pzU"/>
+<div class="absolute inset-0 bg-gradient-to-t from-slate-900 to-transparent"></div>
+<!-- Floater Card -->
+<div class="absolute bottom-8 left-8 right-8 rounded-xl border border-slate-700 bg-slate-900/90 p-4 backdrop-blur-md shadow-lg">
+<div class="flex items-center gap-4">
+<div class="h-10 w-10 rounded-full bg-green-500/20 flex items-center justify-center text-green-500">
+<span class="material-symbols-outlined">trending_up</span>
+</div>
+<div>
+<p class="text-xs font-semibold uppercase text-gray-400">Result</p>
+<p class="font-bold text-white">40% Increase in Detection Rate</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Services Grid -->
+<section class="py-20 bg-background-light dark:bg-background-dark">
+<div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+<div class="text-center mb-16">
+<h2 class="text-3xl font-bold tracking-tight text-slate-900 dark:text-white sm:text-4xl">Specialized Capabilities</h2>
+<p class="mt-4 text-slate-600 dark:text-text-secondary">Beyond standard pentesting, we offer advanced adversary simulation capabilities.</p>
+</div>
+<div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+<!-- Service 1 -->
+<div class="p-6 rounded-xl bg-white dark:bg-surface-dark border border-gray-200 dark:border-border-dark shadow-sm hover:shadow-md transition-shadow">
+<div class="mb-4 text-primary">
+<span class="material-symbols-outlined text-4xl">bug_report</span>
+</div>
+<h3 class="text-lg font-bold text-slate-900 dark:text-white mb-2">Malware Development</h3>
+<p class="text-sm text-slate-600 dark:text-text-secondary">Custom payloads designed to bypass your specific EDR/AV solutions.</p>
+</div>
+<!-- Service 2 -->
+<div class="p-6 rounded-xl bg-white dark:bg-surface-dark border border-gray-200 dark:border-border-dark shadow-sm hover:shadow-md transition-shadow">
+<div class="mb-4 text-primary">
+<span class="material-symbols-outlined text-4xl">engineering</span>
+</div>
+<h3 class="text-lg font-bold text-slate-900 dark:text-white mb-2">Social Engineering</h3>
+<p class="text-sm text-slate-600 dark:text-text-secondary">Testing the human element through spear-phishing and vishing campaigns.</p>
+</div>
+<!-- Service 3 -->
+<div class="p-6 rounded-xl bg-white dark:bg-surface-dark border border-gray-200 dark:border-border-dark shadow-sm hover:shadow-md transition-shadow">
+<div class="mb-4 text-primary">
+<span class="material-symbols-outlined text-4xl">door_open</span>
+</div>
+<h3 class="text-lg font-bold text-slate-900 dark:text-white mb-2">Physical Breaches</h3>
+<p class="text-sm text-slate-600 dark:text-text-secondary">On-site covert entry attempts to test physical security controls and badge access.</p>
+</div>
+<!-- Service 4 -->
+<div class="p-6 rounded-xl bg-white dark:bg-surface-dark border border-gray-200 dark:border-border-dark shadow-sm hover:shadow-md transition-shadow">
+<div class="mb-4 text-primary">
+<span class="material-symbols-outlined text-4xl">cloud_off</span>
+</div>
+<h3 class="text-lg font-bold text-slate-900 dark:text-white mb-2">Cloud Exploitation</h3>
+<p class="text-sm text-slate-600 dark:text-text-secondary">Targeted attacks against AWS, Azure, and GCP environments and IAM misconfigurations.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Pricing/Tiers -->
+<section class="py-20 bg-surface-dark border-y border-border-dark">
+<div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+<div class="text-center mb-16">
+<h2 class="text-3xl font-bold tracking-tight text-white sm:text-4xl">Engagement Tiers</h2>
+<p class="mt-4 text-text-secondary">Choose the level of adversary emulation that matches your maturity.</p>
+</div>
+<div class="grid md:grid-cols-3 gap-8">
+<!-- Tier 1 -->
+<div class="flex flex-col rounded-2xl bg-background-dark border border-border-dark p-8">
+<h3 class="text-xl font-bold text-white">Vulnerability Assessment</h3>
+<div class="mt-4 flex items-baseline">
+<span class="text-4xl font-bold tracking-tight text-white">Standard</span>
+</div>
+<p class="mt-4 text-sm text-text-secondary">Automated scanning with manual verification to identify known vulnerabilities.</p>
+<ul class="mt-8 space-y-4 flex-1">
+<li class="flex items-center gap-3 text-sm text-gray-300"><span class="material-symbols-outlined text-green-500 text-sm">check</span> Automated Scanning</li>
+<li class="flex items-center gap-3 text-sm text-gray-300"><span class="material-symbols-outlined text-green-500 text-sm">check</span> Verification of High Risks</li>
+<li class="flex items-center gap-3 text-sm text-gray-300"><span class="material-symbols-outlined text-green-500 text-sm">check</span> Compliance Reporting</li>
+<li class="flex items-center gap-3 text-sm text-gray-500"><span class="material-symbols-outlined text-gray-500 text-sm">close</span> Exploitation</li>
+</ul>
+<button class="mt-8 w-full rounded-lg border border-border-dark bg-transparent py-3 text-sm font-bold text-white hover:bg-border-dark transition-colors">Select Plan</button>
+</div>
+<!-- Tier 2 (Highlighted) -->
+<div class="relative flex flex-col rounded-2xl bg-background-dark border border-primary p-8 shadow-2xl shadow-primary/10">
+<div class="absolute -top-4 left-1/2 -translate-x-1/2 rounded-full bg-primary px-4 py-1 text-xs font-bold text-background-dark">RECOMMENDED</div>
+<h3 class="text-xl font-bold text-white">Penetration Test</h3>
+<div class="mt-4 flex items-baseline">
+<span class="text-4xl font-bold tracking-tight text-white">Advanced</span>
+</div>
+<p class="mt-4 text-sm text-text-secondary">Goal-oriented exploitation to demonstrate the impact of vulnerabilities.</p>
+<ul class="mt-8 space-y-4 flex-1">
+<li class="flex items-center gap-3 text-sm text-gray-300"><span class="material-symbols-outlined text-primary text-sm">check</span> All Assessment Features</li>
+<li class="flex items-center gap-3 text-sm text-gray-300"><span class="material-symbols-outlined text-primary text-sm">check</span> Manual Exploitation</li>
+<li class="flex items-center gap-3 text-sm text-gray-300"><span class="material-symbols-outlined text-primary text-sm">check</span> Priv Esc Attempts</li>
+<li class="flex items-center gap-3 text-sm text-gray-300"><span class="material-symbols-outlined text-primary text-sm">check</span> Proof of Concept Report</li>
+</ul>
+<button class="mt-8 w-full rounded-lg bg-primary py-3 text-sm font-bold text-background-dark hover:bg-primary/90 transition-colors">Select Plan</button>
+</div>
+<!-- Tier 3 -->
+<div class="flex flex-col rounded-2xl bg-background-dark border border-border-dark p-8">
+<h3 class="text-xl font-bold text-white">Red Team Operation</h3>
+<div class="mt-4 flex items-baseline">
+<span class="text-4xl font-bold tracking-tight text-white">Elite</span>
+</div>
+<p class="mt-4 text-sm text-text-secondary">Full-scope adversary emulation testing your people, process, and technology.</p>
+<ul class="mt-8 space-y-4 flex-1">
+<li class="flex items-center gap-3 text-sm text-gray-300"><span class="material-symbols-outlined text-green-500 text-sm">check</span> Full Kill Chain Execution</li>
+<li class="flex items-center gap-3 text-sm text-gray-300"><span class="material-symbols-outlined text-green-500 text-sm">check</span> Social Engineering &amp; Physical</li>
+<li class="flex items-center gap-3 text-sm text-gray-300"><span class="material-symbols-outlined text-green-500 text-sm">check</span> Blue Team Evasion</li>
+<li class="flex items-center gap-3 text-sm text-gray-300"><span class="material-symbols-outlined text-green-500 text-sm">check</span> Custom Malware Dev</li>
+</ul>
+<button class="mt-8 w-full rounded-lg border border-border-dark bg-transparent py-3 text-sm font-bold text-white hover:bg-border-dark transition-colors">Select Plan</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-background-dark pt-16 pb-8 border-t border-border-dark">
+<div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+<div class="grid grid-cols-2 gap-8 md:grid-cols-4 mb-12">
+<div class="col-span-2 md:col-span-1">
+<div class="flex items-center gap-2 mb-4">
+<div class="flex size-6 items-center justify-center rounded bg-primary/10 text-primary">
+<span class="material-symbols-outlined text-sm">security</span>
+</div>
+<h2 class="text-base font-bold text-white">RedOpSec</h2>
+</div>
+<p class="text-sm text-text-secondary mb-4">Offensive Security for the Modern Enterprise. We hack you so they can't.</p>
+<div class="flex gap-4">
+<a class="text-gray-400 hover:text-primary" href="#"><span class="material-symbols-outlined">mail</span></a>
+<a class="text-gray-400 hover:text-primary" href="#"><span class="material-symbols-outlined">call</span></a>
+<a class="text-gray-400 hover:text-primary" href="#"><span class="material-symbols-outlined">public</span></a>
+</div>
+</div>
+<div>
+<h3 class="text-sm font-semibold text-white mb-4">Services</h3>
+<ul class="space-y-2 text-sm text-text-secondary">
+<li><a class="hover:text-primary" href="#">Red Teaming</a></li>
+<li><a class="hover:text-primary" href="#">Penetration Testing</a></li>
+<li><a class="hover:text-primary" href="#">Web App Security</a></li>
+<li><a class="hover:text-primary" href="#">Cloud Security</a></li>
+</ul>
+</div>
+<div>
+<h3 class="text-sm font-semibold text-white mb-4">Company</h3>
+<ul class="space-y-2 text-sm text-text-secondary">
+<li><a class="hover:text-primary" href="#">About Us</a></li>
+<li><a class="hover:text-primary" href="#">Careers</a></li>
+<li><a class="hover:text-primary" href="#">Legal &amp; ROE</a></li>
+<li><a class="hover:text-primary" href="#">Contact</a></li>
+</ul>
+</div>
+<div>
+<h3 class="text-sm font-semibold text-white mb-4">Secure Comms</h3>
+<p class="text-xs text-text-secondary mb-2">Use PGP for sensitive inquiries.</p>
+<button class="text-xs font-mono bg-surface-dark border border-border-dark p-2 rounded text-primary hover:bg-border-dark transition-colors w-full text-left">
+                        0x4D2A...8F91
+                    </button>
+</div>
+</div>
+<div class="border-t border-border-dark pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="text-xs text-gray-500">© 2023 RedOpSec Inc. All rights reserved.</p>
+<div class="flex gap-6 text-xs text-gray-500">
+<a class="hover:text-white" href="#">Privacy Policy</a>
+<a class="hover:text-white" href="#">Terms of Service</a>
+</div>
+</div>
+</div>
+</footer>
+</body></html>

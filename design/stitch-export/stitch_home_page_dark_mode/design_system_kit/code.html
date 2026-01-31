@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Design System Kit - Cybersecurity</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#0db9f2",
+              "background-light": "#f5f8f8",
+              "background-dark": "#101e22",
+              "surface-dark": "#182b31",
+            },
+            fontFamily: {
+              "display": ["Inter", "sans-serif"],
+              "mono": ["ui-monospace", "SFMono-Regular", "Menlo", "Monaco", "Consolas", "Liberation Mono", "Courier New", "monospace"],
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "md": "0.375rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+            boxShadow: {
+                'glow': '0 0 20px rgba(13, 185, 242, 0.15)',
+                'glow-strong': '0 0 30px rgba(13, 185, 242, 0.3)',
+            }
+          },
+        },
+      }
+    </script>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-white font-display antialiased selection:bg-primary/30 selection:text-primary min-h-screen flex flex-col">
+<!-- Ambient Background Effect -->
+<div aria-label="Abstract blue cyber gradient background glow" class="fixed inset-0 z-0 pointer-events-none opacity-30" role="img" style="background: radial-gradient(circle at 60% -10%, #0db9f2 0%, transparent 45%);"></div>
+<main class="relative z-10 mx-auto w-full max-w-6xl px-6 py-12 lg:px-12 flex flex-col gap-16">
+<!-- Header -->
+<header class="flex flex-col md:flex-row md:items-end justify-between gap-6 border-b border-slate-200 dark:border-slate-800/60 pb-8">
+<div class="flex flex-col gap-3">
+<div class="flex items-center gap-3">
+<div class="flex h-10 w-10 items-center justify-center rounded bg-primary/20 text-primary">
+<span class="material-symbols-outlined">dataset</span>
+</div>
+<p class="text-4xl font-black leading-tight tracking-tight text-slate-900 dark:text-white">Design System Kit v1.0</p>
+</div>
+<p class="text-[#90bccb] text-lg font-normal">Pentesting &amp; Red Teaming UI Library</p>
+</div>
+<div class="flex flex-col items-start md:items-end gap-1">
+<span class="text-xs font-mono uppercase tracking-widest text-slate-500">Last Updated</span>
+<span class="text-sm font-medium text-slate-300">October 24, 2023</span>
+</div>
+</header>
+<!-- 01. Foundations -->
+<section class="flex flex-col gap-10">
+<div class="flex items-center gap-4">
+<h2 class="text-2xl font-bold tracking-tight text-slate-900 dark:text-white">01. Foundations</h2>
+<div class="h-px flex-1 bg-gradient-to-r from-slate-800 to-transparent"></div>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+<!-- Color Palette -->
+<div class="lg:col-span-7 flex flex-col gap-6">
+<h3 class="text-sm font-bold uppercase tracking-wider text-slate-500">Color Palette</h3>
+<div class="grid grid-cols-2 sm:grid-cols-4 gap-4">
+<!-- Primary -->
+<div class="group flex flex-col gap-3">
+<div class="h-24 w-full rounded-lg bg-[#0db9f2] shadow-lg ring-1 ring-white/5 transition-transform group-hover:-translate-y-1"></div>
+<div class="flex flex-col">
+<span class="text-sm font-semibold text-white">Primary</span>
+<span class="text-xs text-slate-500 font-mono">#0DB9F2</span>
+<span class="text-xs text-slate-600">Electric Blue</span>
+</div>
+</div>
+<!-- Background -->
+<div class="group flex flex-col gap-3">
+<div class="h-24 w-full rounded-lg bg-[#101e22] shadow-lg ring-1 ring-white/10 transition-transform group-hover:-translate-y-1"></div>
+<div class="flex flex-col">
+<span class="text-sm font-semibold text-white">Dark BG</span>
+<span class="text-xs text-slate-500 font-mono">#101E22</span>
+<span class="text-xs text-slate-600">Deep Navy</span>
+</div>
+</div>
+<!-- Surface -->
+<div class="group flex flex-col gap-3">
+<div class="h-24 w-full rounded-lg bg-[#182b31] shadow-lg ring-1 ring-white/10 transition-transform group-hover:-translate-y-1"></div>
+<div class="flex flex-col">
+<span class="text-sm font-semibold text-white">Surface</span>
+<span class="text-xs text-slate-500 font-mono">#182B31</span>
+<span class="text-xs text-slate-600">Card BG</span>
+</div>
+</div>
+<!-- Critical -->
+<div class="group flex flex-col gap-3">
+<div class="h-24 w-full rounded-lg bg-red-500 shadow-lg ring-1 ring-white/5 transition-transform group-hover:-translate-y-1"></div>
+<div class="flex flex-col">
+<span class="text-sm font-semibold text-white">Critical</span>
+<span class="text-xs text-slate-500 font-mono">#EF4444</span>
+<span class="text-xs text-slate-600">Alert State</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Typography Scale -->
+<div class="lg:col-span-5 flex flex-col gap-6">
+<h3 class="text-sm font-bold uppercase tracking-wider text-slate-500">Typography (Inter)</h3>
+<div class="flex flex-col gap-6 rounded-xl border border-white/5 bg-white/5 p-6 backdrop-blur-sm">
+<div class="flex flex-col gap-1">
+<span class="text-xs text-slate-500 font-mono">H1 / Bold / 36px</span>
+<h1 class="text-4xl font-bold tracking-tight text-white">Global Threat Map</h1>
+</div>
+<div class="flex flex-col gap-1">
+<span class="text-xs text-slate-500 font-mono">H2 / Bold / 24px</span>
+<h2 class="text-2xl font-bold tracking-tight text-white">Network Vulnerabilities</h2>
+</div>
+<div class="flex flex-col gap-1">
+<span class="text-xs text-slate-500 font-mono">H3 / Semibold / 18px</span>
+<h3 class="text-lg font-semibold text-white">System Status: Operational</h3>
+</div>
+<div class="flex flex-col gap-1">
+<span class="text-xs text-slate-500 font-mono">Body / Regular / 16px</span>
+<p class="text-base text-slate-400 leading-relaxed">
+                                Automated pentesting tools simulate cyberattacks to identify security weaknesses.
+                            </p>
+</div>
+<div class="flex flex-col gap-1">
+<span class="text-xs text-slate-500 font-mono">Code / Mono / 14px</span>
+<div class="font-mono text-sm text-primary bg-black/40 px-3 py-2 rounded border border-white/5 w-fit">
+                                $ nmap -sC -sV 10.10.11.24
+                            </div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 02. Interactive Components -->
+<section class="flex flex-col gap-10">
+<div class="flex items-center gap-4">
+<h2 class="text-2xl font-bold tracking-tight text-slate-900 dark:text-white">02. Components</h2>
+<div class="h-px flex-1 bg-gradient-to-r from-slate-800 to-transparent"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Buttons -->
+<div class="flex flex-col gap-6">
+<h3 class="text-sm font-bold uppercase tracking-wider text-slate-500">Buttons &amp; Actions</h3>
+<div class="flex flex-col gap-4 rounded-xl border border-white/5 bg-surface-dark p-6 shadow-xl">
+<!-- Primary -->
+<div class="flex items-center justify-between">
+<button class="bg-primary hover:bg-primary/90 text-background-dark font-bold py-2.5 px-6 rounded transition-all shadow-glow hover:shadow-glow-strong">
+                                Primary Action
+                            </button>
+<span class="text-xs text-slate-500 font-mono">Normal</span>
+</div>
+<!-- Secondary -->
+<div class="flex items-center justify-between">
+<button class="bg-transparent border border-primary text-primary hover:bg-primary/10 font-medium py-2.5 px-6 rounded transition-colors">
+                                Secondary
+                            </button>
+<span class="text-xs text-slate-500 font-mono">Outline</span>
+</div>
+<!-- Ghost/Icon -->
+<div class="flex items-center justify-between">
+<button class="text-slate-300 hover:text-white hover:bg-white/5 font-medium py-2 px-4 rounded transition-colors flex items-center gap-2">
+<span class="material-symbols-outlined text-[20px]">download</span>
+                                Download Report
+                            </button>
+<span class="text-xs text-slate-500 font-mono">Ghost</span>
+</div>
+<!-- Disabled -->
+<div class="flex items-center justify-between">
+<button class="bg-slate-800 text-slate-600 font-bold py-2.5 px-6 rounded cursor-not-allowed border border-transparent" disabled="">
+                                Disabled
+                            </button>
+<span class="text-xs text-slate-500 font-mono">Disabled</span>
+</div>
+</div>
+</div>
+<!-- Inputs -->
+<div class="flex flex-col gap-6">
+<h3 class="text-sm font-bold uppercase tracking-wider text-slate-500">Form Fields</h3>
+<div class="flex flex-col gap-5 rounded-xl border border-white/5 bg-surface-dark p-6 shadow-xl h-full">
+<!-- Standard Input -->
+<div class="flex flex-col gap-1.5">
+<label class="text-xs font-semibold uppercase tracking-wider text-slate-400">Target IP Address</label>
+<div class="relative group">
+<span class="material-symbols-outlined absolute left-3 top-2.5 text-slate-500 group-focus-within:text-primary transition-colors text-[20px]">dns</span>
+<input class="w-full bg-[#121b1f] border border-slate-700 rounded-md py-2.5 pl-10 pr-4 text-white placeholder-slate-600 focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none transition-all font-mono text-sm" placeholder="192.168.1.100" type="text"/>
+</div>
+</div>
+<!-- Error State -->
+<div class="flex flex-col gap-1.5">
+<label class="text-xs font-semibold uppercase tracking-wider text-red-400">Port Configuration</label>
+<div class="relative">
+<input class="w-full bg-[#121b1f] border border-red-500/50 rounded-md py-2.5 px-4 text-red-200 focus:border-red-500 focus:ring-1 focus:ring-red-500 focus:outline-none transition-all font-mono text-sm" type="text" value="INVALID_PORT_RANGE"/>
+<span class="material-symbols-outlined absolute right-3 top-2.5 text-red-500 text-[20px]">error</span>
+</div>
+<span class="text-xs text-red-500 mt-0.5">Format must be numeric (e.g., 80, 443)</span>
+</div>
+</div>
+</div>
+<!-- Severity Scale -->
+<div class="flex flex-col gap-6">
+<h3 class="text-sm font-bold uppercase tracking-wider text-slate-500">Severity Badges</h3>
+<div class="flex flex-col gap-4 rounded-xl border border-white/5 bg-surface-dark p-6 shadow-xl h-full justify-center">
+<div class="flex items-center justify-between">
+<span class="inline-flex items-center gap-2 rounded bg-red-500/10 px-3 py-1 text-xs font-bold text-red-500 border border-red-500/20 uppercase tracking-widest w-fit shadow-[0_0_10px_rgba(239,68,68,0.2)]">
+<span class="size-1.5 rounded-full bg-red-500 animate-pulse"></span>
+                                Critical
+                            </span>
+</div>
+<div class="flex items-center justify-between">
+<span class="inline-flex items-center gap-2 rounded bg-orange-500/10 px-3 py-1 text-xs font-bold text-orange-500 border border-orange-500/20 uppercase tracking-widest w-fit">
+<span class="size-1.5 rounded-full bg-orange-500"></span>
+                                High
+                            </span>
+</div>
+<div class="flex items-center justify-between">
+<span class="inline-flex items-center gap-2 rounded bg-amber-500/10 px-3 py-1 text-xs font-bold text-amber-500 border border-amber-500/20 uppercase tracking-widest w-fit">
+<span class="size-1.5 rounded-full bg-amber-500"></span>
+                                Medium
+                            </span>
+</div>
+<div class="flex items-center justify-between">
+<span class="inline-flex items-center gap-2 rounded bg-emerald-500/10 px-3 py-1 text-xs font-bold text-emerald-500 border border-emerald-500/20 uppercase tracking-widest w-fit">
+<span class="size-1.5 rounded-full bg-emerald-500"></span>
+                                Low
+                            </span>
+</div>
+<div class="flex items-center justify-between">
+<span class="inline-flex items-center gap-2 rounded bg-blue-500/10 px-3 py-1 text-xs font-bold text-blue-400 border border-blue-500/20 uppercase tracking-widest w-fit">
+<span class="size-1.5 rounded-full bg-blue-400"></span>
+                                Info
+                            </span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 03. Modules & Cards -->
+<section class="flex flex-col gap-10 pb-20">
+<div class="flex items-center gap-4">
+<h2 class="text-2xl font-bold tracking-tight text-slate-900 dark:text-white">03. UI Modules</h2>
+<div class="h-px flex-1 bg-gradient-to-r from-slate-800 to-transparent"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<!-- Card Style 1: Glassmorphism Dashboard Widget -->
+<div class="group relative overflow-hidden rounded-xl border border-slate-700/50 bg-surface-dark/60 p-6 backdrop-blur-md transition-all hover:border-primary/50 hover:shadow-glow">
+<!-- Header -->
+<div class="flex items-start justify-between mb-6">
+<div class="flex items-center gap-4">
+<div class="flex h-12 w-12 items-center justify-center rounded-lg bg-gradient-to-br from-primary/20 to-transparent border border-primary/20 text-primary">
+<span class="material-symbols-outlined text-[24px]">security</span>
+</div>
+<div class="flex flex-col">
+<h4 class="text-lg font-bold text-white leading-none mb-1">Firewall Status</h4>
+<p class="text-xs text-slate-400">Gateway: 192.168.0.1</p>
+</div>
+</div>
+<div class="flex items-center gap-2 bg-emerald-500/10 px-2 py-1 rounded border border-emerald-500/20">
+<span class="flex h-2 w-2 rounded-full bg-emerald-500 shadow-[0_0_8px_#10B981]"></span>
+<span class="text-xs font-bold text-emerald-500 uppercase">Active</span>
+</div>
+</div>
+<!-- Content -->
+<div class="space-y-5">
+<div class="flex flex-col gap-2">
+<div class="flex justify-between items-end">
+<span class="text-xs font-semibold uppercase tracking-wider text-slate-500">Threat Prevention</span>
+<span class="text-sm font-mono text-primary">98.4%</span>
+</div>
+<div class="h-1.5 w-full rounded-full bg-slate-700/50 overflow-hidden">
+<div class="h-full w-[98.4%] rounded-full bg-gradient-to-r from-primary to-cyan-300"></div>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-4 pt-2 border-t border-white/5">
+<div class="flex flex-col">
+<span class="text-xs text-slate-500 mb-1">Packets Blocked</span>
+<span class="text-lg font-mono font-medium text-white">24,892</span>
+</div>
+<div class="flex flex-col">
+<span class="text-xs text-slate-500 mb-1">Uptime</span>
+<span class="text-lg font-mono font-medium text-white">14d 2h</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Card Style 2: Terminal/Log Viewer -->
+<div class="relative overflow-hidden rounded-xl border border-slate-700/50 bg-[#0c1214] p-0 backdrop-blur-md flex flex-col h-full shadow-2xl">
+<!-- Terminal Header -->
+<div class="flex items-center justify-between border-b border-white/5 bg-white/5 px-4 py-3">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-slate-500 text-[16px]">terminal</span>
+<span class="text-xs font-bold uppercase tracking-wider text-slate-400">Live Scan Output</span>
+</div>
+<div class="flex gap-1.5">
+<div class="h-2.5 w-2.5 rounded-full bg-red-500/20 border border-red-500/50"></div>
+<div class="h-2.5 w-2.5 rounded-full bg-amber-500/20 border border-amber-500/50"></div>
+<div class="h-2.5 w-2.5 rounded-full bg-emerald-500/20 border border-emerald-500/50"></div>
+</div>
+</div>
+<!-- Terminal Body -->
+<div class="p-5 font-mono text-xs leading-loose flex-1 overflow-y-auto">
+<div class="flex gap-3 opacity-50">
+<span class="text-slate-500">14:02:11</span>
+<span class="text-blue-400 font-bold w-10">INFO</span>
+<span class="text-slate-300">Initiating nmap scan on target_host...</span>
+</div>
+<div class="flex gap-3 opacity-70">
+<span class="text-slate-500">14:02:15</span>
+<span class="text-amber-500 font-bold w-10">WARN</span>
+<span class="text-slate-300">Port 8080 open (http-proxy)</span>
+</div>
+<div class="flex gap-3 border-l-2 border-red-500/30 pl-3 -ml-3 bg-red-500/5 my-1 py-1">
+<span class="text-slate-500">14:02:42</span>
+<span class="text-red-500 font-bold w-10">CRIT</span>
+<span class="text-red-100">CVE-2023-1452 vulnerability detected</span>
+</div>
+<div class="flex gap-3">
+<span class="text-slate-500">14:02:45</span>
+<span class="text-emerald-500 font-bold w-10">SUCC</span>
+<span class="text-slate-300">Exploit payload verified</span>
+</div>
+<div class="flex gap-3 mt-2">
+<span class="text-primary font-bold animate-pulse">&gt;</span>
+<span class="text-white">Generating report_v2.pdf<span class="animate-pulse">_</span></span>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+</body></html>

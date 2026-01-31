@@ -1,0 +1,34 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+enum LeadStatus {
+  NEW
+  REPLIED
+  ARCHIVED
+}
+
+model Lead {
+  id              String     @id @default(cuid())
+  createdAt       DateTime   @default(now())
+  name            String
+  company         String
+  email           String
+  serviceInterest String
+  scope           String
+  ndaRequired     Boolean    @default(false)
+  status          LeadStatus @default(NEW)
+}
+
+model Estimate {
+  id         String   @id @default(cuid())
+  createdAt  DateTime @default(now())
+  email      String?
+  inputsJson Json
+  resultJson Json
+}

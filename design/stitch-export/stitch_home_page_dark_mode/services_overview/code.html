@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Services Overview - CyberGuard Consulting</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;family=Noto+Sans:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Theme Configuration -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#0db9f2",
+                        "background-light": "#f5f8f8",
+                        "background-dark": "#101e23",
+                        "glass-border": "rgba(255, 255, 255, 0.08)",
+                        "glass-bg": "rgba(24, 45, 52, 0.6)",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"],
+                        "body": ["Noto Sans", "sans-serif"],
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        /* Custom scrollbar for table */
+        ::-webkit-scrollbar {
+            width: 8px;
+            height: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #101e23; 
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #315a68; 
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #4a7c8f; 
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-white font-display overflow-x-hidden selection:bg-primary selection:text-[#101e23]">
+<div class="relative flex min-h-screen w-full flex-col group/design-root">
+<!-- Navigation -->
+<header class="sticky top-0 z-50 flex items-center justify-between whitespace-nowrap border-b border-solid border-b-[#223f49] bg-[#101e23]/90 backdrop-blur-md px-4 py-3 md:px-10">
+<div class="flex items-center gap-4 text-white">
+<div class="size-8 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-3xl">shield_lock</span>
+</div>
+<h2 class="text-white text-lg font-bold leading-tight tracking-[-0.015em]">CyberGuard Consulting</h2>
+</div>
+<div class="hidden lg:flex flex-1 justify-end gap-8">
+<div class="flex items-center gap-9">
+<a class="text-white text-sm font-medium leading-normal hover:text-primary transition-colors" href="#">Services</a>
+<a class="text-slate-400 text-sm font-medium leading-normal hover:text-white transition-colors" href="#">About Us</a>
+<a class="text-slate-400 text-sm font-medium leading-normal hover:text-white transition-colors" href="#">Case Studies</a>
+<a class="text-slate-400 text-sm font-medium leading-normal hover:text-white transition-colors" href="#">Resources</a>
+<a class="text-slate-400 text-sm font-medium leading-normal hover:text-white transition-colors" href="#">Contact</a>
+</div>
+<button class="flex cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-[#101e23] text-sm font-bold leading-normal tracking-[0.015em] hover:bg-opacity-90 transition-opacity">
+<span class="truncate">Request Quote</span>
+</button>
+</div>
+<!-- Mobile Menu Icon -->
+<div class="lg:hidden text-white">
+<span class="material-symbols-outlined">menu</span>
+</div>
+</header>
+<main class="flex-1 flex flex-col items-center">
+<!-- Hero Section -->
+<div class="w-full max-w-[1200px] px-4 md:px-8 py-8 md:py-12">
+<div class="@container">
+<div class="flex min-h-[400px] flex-col gap-6 bg-cover bg-center bg-no-repeat rounded-xl items-center justify-center p-6 md:p-12 relative overflow-hidden" data-alt="Abstract dark blue cyber grid background with glowing nodes" style='background-image: linear-gradient(rgba(16, 30, 35, 0.7) 0%, rgba(16, 30, 35, 0.9) 100%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuDsU6LmPPqxl0bTD08AuWGLIYIYAb3tWowhiIiBMY6nDk6r2mcI5MjUpX9EtASGHcKULUe2Ih4ECzD2kTQlIud8ao_cEvAjT1iDcvGLew0Q_k_vkvmvV2rYczBW8bK9CrRVrZXx_FOIuTGaATAbDMaZ19UKe3fb3fzNkXofL79wFQHcJSjh1Tv9qRl1o1qKE1TRVhk_I_zcmgSrT4lt1qcjFVuBkSO0072Wt_LKr1sKwuPboKQM9UdpLr0Lq5dNt4Mn0ROin1jpB-M");'>
+<!-- Content -->
+<div class="flex flex-col gap-4 text-center max-w-3xl z-10">
+<h1 class="text-white text-4xl font-black leading-tight tracking-[-0.033em] md:text-6xl">
+                                Choose Your Security Engagement
+                            </h1>
+<h2 class="text-slate-300 text-base font-normal leading-relaxed md:text-lg">
+                                Understand the nuances between our offensive security services to find the right fit for your organization's risk profile and maturity level.
+                            </h2>
+</div>
+<div class="flex gap-4 z-10 pt-4">
+<button class="flex cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-6 bg-primary text-[#101e23] text-base font-bold leading-normal hover:scale-105 transition-transform">
+<span class="truncate">Compare Services</span>
+</button>
+<button class="flex cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-6 bg-transparent border border-white/20 text-white text-base font-medium leading-normal hover:bg-white/10 transition-colors">
+<span class="truncate">Talk to an Expert</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Comparison Table Section -->
+<div class="w-full max-w-[1200px] px-4 md:px-8 pb-12">
+<div class="flex items-center gap-3 pb-6 px-2">
+<span class="material-symbols-outlined text-primary text-3xl">table_chart</span>
+<h2 class="text-white text-[22px] font-bold leading-tight">Comparison Matrix</h2>
+</div>
+<div class="overflow-hidden rounded-xl border border-glass-border bg-glass-bg backdrop-blur-sm shadow-2xl">
+<div class="overflow-x-auto">
+<table class="w-full min-w-[800px]">
+<thead>
+<tr class="bg-[#101e23]/80 border-b border-glass-border">
+<th class="px-6 py-5 text-left text-slate-400 w-1/4 text-sm font-semibold uppercase tracking-wider">Feature</th>
+<th class="px-6 py-5 text-left text-primary w-1/4 text-lg font-bold">Penetration Testing</th>
+<th class="px-6 py-5 text-left text-[#ef4444] w-1/4 text-lg font-bold">Red Teaming</th>
+<th class="px-6 py-5 text-left text-[#a855f7] w-1/4 text-lg font-bold">Purple Teaming</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-glass-border">
+<tr class="hover:bg-white/5 transition-colors">
+<td class="px-6 py-4 text-slate-300 font-medium">Objective</td>
+<td class="px-6 py-4 text-slate-400 text-sm">Find all vulnerabilities</td>
+<td class="px-6 py-4 text-slate-400 text-sm">Simulate a specific threat actor</td>
+<td class="px-6 py-4 text-slate-400 text-sm">Collaborative defense improvement</td>
+</tr>
+<tr class="hover:bg-white/5 transition-colors">
+<td class="px-6 py-4 text-slate-300 font-medium">Scope</td>
+<td class="px-6 py-4 text-slate-400 text-sm">Broad &amp; comprehensive</td>
+<td class="px-6 py-4 text-slate-400 text-sm">Objective-focused &amp; narrow</td>
+<td class="px-6 py-4 text-slate-400 text-sm">Targeted scenarios</td>
+</tr>
+<tr class="hover:bg-white/5 transition-colors">
+<td class="px-6 py-4 text-slate-300 font-medium">Stealth</td>
+<td class="px-6 py-4 text-slate-400 text-sm">No (Loud)</td>
+<td class="px-6 py-4 text-slate-400 text-sm">Yes (High Stealth)</td>
+<td class="px-6 py-4 text-slate-400 text-sm">No (Collaborative)</td>
+</tr>
+<tr class="hover:bg-white/5 transition-colors">
+<td class="px-6 py-4 text-slate-300 font-medium">Duration</td>
+<td class="px-6 py-4 text-slate-400 text-sm">1-3 Weeks</td>
+<td class="px-6 py-4 text-slate-400 text-sm">4-12 Weeks</td>
+<td class="px-6 py-4 text-slate-400 text-sm">2-4 Weeks</td>
+</tr>
+<tr class="hover:bg-white/5 transition-colors">
+<td class="px-6 py-4 text-slate-300 font-medium">Methodology</td>
+<td class="px-6 py-4 text-slate-400 text-sm">Systematic scanning &amp; exploitation</td>
+<td class="px-6 py-4 text-slate-400 text-sm">Adversarial simulation &amp; evasion</td>
+<td class="px-6 py-4 text-slate-400 text-sm">Real-time feedback loop</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+<!-- Deep Dive Section: Pentesting -->
+<div class="w-full max-w-[1200px] px-4 md:px-8 py-6">
+<div class="flex items-center gap-3 pb-6 px-2">
+<span class="material-symbols-outlined text-primary text-3xl">bug_report</span>
+<h2 class="text-white text-[22px] font-bold leading-tight">Penetration Testing</h2>
+</div>
+<div class="rounded-xl border border-glass-border bg-glass-bg backdrop-blur-md p-6 md:p-8 flex flex-col lg:flex-row gap-8 shadow-lg">
+<div class="flex-1 flex flex-col gap-6">
+<div>
+<h3 class="text-xl font-bold text-white mb-2">Systematic Vulnerability Discovery</h3>
+<p class="text-slate-400 text-sm leading-relaxed">
+                                A comprehensive assessment designed to identify and validate vulnerabilities across your external and internal networks, web applications, and APIs before attackers can exploit them. We verify findings to remove false positives.
+                            </p>
+</div>
+<!-- Chips -->
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1 rounded-full bg-slate-800 border border-slate-700 text-xs font-medium text-slate-300 flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">visibility_off</span> Black-box
+                            </span>
+<span class="px-3 py-1 rounded-full bg-slate-800 border border-slate-700 text-xs font-medium text-slate-300 flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">visibility</span> Gray-box
+                            </span>
+<span class="px-3 py-1 rounded-full bg-slate-800 border border-slate-700 text-xs font-medium text-slate-300 flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">code</span> White-box
+                            </span>
+</div>
+<!-- Deliverables -->
+<div class="space-y-3 bg-[#101e23]/50 p-4 rounded-lg border border-white/5">
+<p class="text-xs font-bold text-slate-500 uppercase tracking-widest">What you get</p>
+<ul class="space-y-2">
+<li class="flex items-start gap-2 text-sm text-slate-300">
+<span class="material-symbols-outlined text-primary text-lg">check_circle</span>
+                                    Executive Summary of Business Risk
+                                </li>
+<li class="flex items-start gap-2 text-sm text-slate-300">
+<span class="material-symbols-outlined text-primary text-lg">check_circle</span>
+                                    Detailed Technical Findings &amp; Proof of Concepts
+                                </li>
+<li class="flex items-start gap-2 text-sm text-slate-300">
+<span class="material-symbols-outlined text-primary text-lg">check_circle</span>
+                                    Prioritized Remediation Roadmap
+                                </li>
+</ul>
+</div>
+<!-- Timeline -->
+<div class="pt-2">
+<div class="flex justify-between text-xs text-slate-400 mb-2">
+<span>Timeline Estimate</span>
+<span class="text-white font-bold">1 - 3 Weeks</span>
+</div>
+<div class="w-full h-2 bg-slate-800 rounded-full overflow-hidden">
+<div class="h-full bg-primary w-1/4 rounded-full"></div>
+</div>
+</div>
+</div>
+<!-- Image / Visual -->
+<div class="w-full lg:w-[400px] shrink-0 h-[300px] lg:h-auto rounded-lg bg-cover bg-center border border-white/10" data-alt="Close up of computer code on a dark screen representing vulnerability scanning" style='background-image: linear-gradient(to top, rgba(16,30,35,0.8), transparent), url("https://lh3.googleusercontent.com/aida-public/AB6AXuBvKzUd1mb3_VjpmlV-0tT-uCPj915-tqM9R3_hawhYzuXMEeox6ONa0OPmg8xPV8ug2_rruV-jhMQOWL0X7dgUgRU-M3eauvIYHkC_uGU5OtlLYcgXcD7Ij9DqVmH9rIlSN1FeOJb5o7qYwP3lYTXNqbhvnlNI-oRpcgwKLfl34ikX6kQajxIU_7wMLRTR3JcFSZnhJKWDgiL8TAleqS40OlyE6IDyg-Tduq2ma0yA1g4WVn6k79OG0dcDkGjGzBtjoju4RtNAzNs");'>
+<div class="h-full w-full flex items-end p-4">
+<button class="w-full py-2 bg-primary hover:bg-primary/90 text-[#101e23] font-bold rounded-lg transition-colors">
+                                 Request Pentest Quote
+                             </button>
+</div>
+</div>
+</div>
+</div>
+<!-- Deep Dive Section: Red Teaming -->
+<div class="w-full max-w-[1200px] px-4 md:px-8 py-6">
+<div class="flex items-center gap-3 pb-6 px-2">
+<span class="material-symbols-outlined text-[#ef4444] text-3xl">swords</span>
+<h2 class="text-white text-[22px] font-bold leading-tight">Red Teaming</h2>
+</div>
+<div class="rounded-xl border border-glass-border bg-glass-bg backdrop-blur-md p-6 md:p-8 flex flex-col lg:flex-row gap-8 shadow-lg">
+<div class="flex-1 flex flex-col gap-6">
+<div>
+<h3 class="text-xl font-bold text-white mb-2">Advanced Adversary Simulation</h3>
+<p class="text-slate-400 text-sm leading-relaxed">
+                                A full-scope, multi-layered attack simulation designed to test your organization's detection and response capabilities. We mimic the TTPs (Tactics, Techniques, and Procedures) of real-world threat actors to access critical assets.
+                            </p>
+</div>
+<!-- Chips -->
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1 rounded-full bg-slate-800 border border-slate-700 text-xs font-medium text-slate-300 flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">target</span> Objective-Based
+                            </span>
+<span class="px-3 py-1 rounded-full bg-slate-800 border border-slate-700 text-xs font-medium text-slate-300 flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">person_alert</span> Social Engineering
+                            </span>
+<span class="px-3 py-1 rounded-full bg-slate-800 border border-slate-700 text-xs font-medium text-slate-300 flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">domain</span> Physical Breach
+                            </span>
+</div>
+<!-- Deliverables -->
+<div class="space-y-3 bg-[#101e23]/50 p-4 rounded-lg border border-white/5">
+<p class="text-xs font-bold text-slate-500 uppercase tracking-widest">What you get</p>
+<ul class="space-y-2">
+<li class="flex items-start gap-2 text-sm text-slate-300">
+<span class="material-symbols-outlined text-[#ef4444] text-lg">check_circle</span>
+                                    Attack Narrative &amp; Timeline
+                                </li>
+<li class="flex items-start gap-2 text-sm text-slate-300">
+<span class="material-symbols-outlined text-[#ef4444] text-lg">check_circle</span>
+                                    Detection Gap Analysis (Blue Team performance)
+                                </li>
+<li class="flex items-start gap-2 text-sm text-slate-300">
+<span class="material-symbols-outlined text-[#ef4444] text-lg">check_circle</span>
+                                    Systemic Weakness Report
+                                </li>
+</ul>
+</div>
+<!-- Timeline -->
+<div class="pt-2">
+<div class="flex justify-between text-xs text-slate-400 mb-2">
+<span>Timeline Estimate</span>
+<span class="text-white font-bold">4 - 12 Weeks</span>
+</div>
+<div class="w-full h-2 bg-slate-800 rounded-full overflow-hidden">
+<div class="h-full bg-[#ef4444] w-3/4 rounded-full ml-0"></div>
+</div>
+</div>
+</div>
+<!-- Image / Visual -->
+<div class="w-full lg:w-[400px] shrink-0 h-[300px] lg:h-auto rounded-lg bg-cover bg-center border border-white/10" data-alt="Abstract red laser lines in dark environment symbolizing stealth attack" style='background-image: linear-gradient(to top, rgba(16,30,35,0.8), transparent), url("https://lh3.googleusercontent.com/aida-public/AB6AXuDda2qFXMbmXmzLFKxd7eaLW45Sw9AgddhIsOIQSnvGg61kT_KCziw4zos_I-nh2h28m2CKk4keMjjPXgNnZBfUIo9b5Fl3ulEx-YErXLyE6XCft29YBBTw0IO_Fo8uhaTNEArxr1M6NsHo0bEySYdT1LXdhF4sz_UW9o1XBTL92cDvyRWWmqTD9yrYS_mckRXONqV-0p1H9WwfEV699NiEeX4Cbeo_eHa24eWbiJuht8pnznFy3w09Xak0Lw_iARAD5d4d2E0rgv4");'>
+<div class="h-full w-full flex items-end p-4">
+<button class="w-full py-2 bg-[#ef4444] hover:bg-red-600 text-white font-bold rounded-lg transition-colors">
+                                 Request Red Team Info
+                             </button>
+</div>
+</div>
+</div>
+</div>
+<!-- Deep Dive Section: Purple Teaming -->
+<div class="w-full max-w-[1200px] px-4 md:px-8 py-6 pb-20">
+<div class="flex items-center gap-3 pb-6 px-2">
+<span class="material-symbols-outlined text-[#a855f7] text-3xl">handshake</span>
+<h2 class="text-white text-[22px] font-bold leading-tight">Purple Teaming</h2>
+</div>
+<div class="rounded-xl border border-glass-border bg-glass-bg backdrop-blur-md p-6 md:p-8 flex flex-col lg:flex-row gap-8 shadow-lg">
+<div class="flex-1 flex flex-col gap-6">
+<div>
+<h3 class="text-xl font-bold text-white mb-2">Collaborative Defense Optimization</h3>
+<p class="text-slate-400 text-sm leading-relaxed">
+                                A collaborative exercise where our Red Team works alongside your Blue Team in real-time. We execute attacks, you try to detect them, and we immediately tune your defenses together for maximum ROI.
+                            </p>
+</div>
+<!-- Chips -->
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1 rounded-full bg-slate-800 border border-slate-700 text-xs font-medium text-slate-300 flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">group_work</span> Collaborative
+                            </span>
+<span class="px-3 py-1 rounded-full bg-slate-800 border border-slate-700 text-xs font-medium text-slate-300 flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">code</span> White-box
+                            </span>
+<span class="px-3 py-1 rounded-full bg-slate-800 border border-slate-700 text-xs font-medium text-slate-300 flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">school</span> Training Focus
+                            </span>
+</div>
+<!-- Deliverables -->
+<div class="space-y-3 bg-[#101e23]/50 p-4 rounded-lg border border-white/5">
+<p class="text-xs font-bold text-slate-500 uppercase tracking-widest">What you get</p>
+<ul class="space-y-2">
+<li class="flex items-start gap-2 text-sm text-slate-300">
+<span class="material-symbols-outlined text-[#a855f7] text-lg">check_circle</span>
+                                    Real-time Defense Tuning &amp; Rule Creation
+                                </li>
+<li class="flex items-start gap-2 text-sm text-slate-300">
+<span class="material-symbols-outlined text-[#a855f7] text-lg">check_circle</span>
+                                    SIEM &amp; EDR Configuration Validation
+                                </li>
+<li class="flex items-start gap-2 text-sm text-slate-300">
+<span class="material-symbols-outlined text-[#a855f7] text-lg">check_circle</span>
+                                    Hands-on Training for your Blue Team
+                                </li>
+</ul>
+</div>
+<!-- Timeline -->
+<div class="pt-2">
+<div class="flex justify-between text-xs text-slate-400 mb-2">
+<span>Timeline Estimate</span>
+<span class="text-white font-bold">2 - 4 Weeks</span>
+</div>
+<div class="w-full h-2 bg-slate-800 rounded-full overflow-hidden">
+<div class="h-full bg-[#a855f7] w-1/2 rounded-full"></div>
+</div>
+</div>
+</div>
+<!-- Image / Visual -->
+<div class="w-full lg:w-[400px] shrink-0 h-[300px] lg:h-auto rounded-lg bg-cover bg-center border border-white/10" data-alt="Abstract purple network nodes connecting symbolizing collaboration" style='background-image: linear-gradient(to top, rgba(16,30,35,0.8), transparent), url("https://lh3.googleusercontent.com/aida-public/AB6AXuCAY8aAfrdzrOlnHvMB42kcccouU5JGjG8gQ898m3RFLSvyvzb_aLoec6adNLLZSm3ogjuQ-06kZVLd8_8gMLc93zPCl69dxNXm0RA0JhLyKJSdWyWvCxN46tM0WUgpiBORyJuqHgaip6e_wieeXki1FxxF2VV8DNz0e614Iyy3OEtkvO2FwrhwuoNtfhlxr9tIRJ1P_IXm6-0TGrWZIoouqoa68d7_8DN7fxZ4rVdeQdkx8pdKVZnlX8W3LtSZ5zstp8CPxazfgIk");'>
+<div class="h-full w-full flex items-end p-4">
+<button class="w-full py-2 bg-[#a855f7] hover:bg-purple-600 text-white font-bold rounded-lg transition-colors">
+                                 Plan a Purple Team
+                             </button>
+</div>
+</div>
+</div>
+</div>
+<!-- Footer CTA -->
+<div class="w-full bg-[#182d34] border-t border-glass-border py-12 px-4">
+<div class="max-w-[960px] mx-auto flex flex-col md:flex-row items-center justify-between gap-8">
+<div class="flex flex-col gap-2">
+<h2 class="text-white text-2xl font-bold">Still not sure which one fits?</h2>
+<p class="text-slate-400">Our security architects can jump on a quick 15-min scoping call to assess your needs.</p>
+</div>
+<div class="flex gap-4">
+<button class="px-6 py-3 bg-primary text-[#101e23] font-bold rounded-lg hover:bg-opacity-90 transition-all">
+                            Book Scoping Call
+                        </button>
+</div>
+</div>
+</div>
+</main>
+</div>
+</body></html>

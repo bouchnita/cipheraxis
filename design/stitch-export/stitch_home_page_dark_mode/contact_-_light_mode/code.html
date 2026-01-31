@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Contact - CyberSec Firm</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#0db9f2",
+                        "background-light": "#f5f8f8",
+                        "background-dark": "#101e22",
+                        "slate-dark": "#1e293b",
+                        "slate-mid": "#475569",
+                        "slate-light": "#94a3b8",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"],
+                        "body": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "2xl": "1rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        /* Custom scrollbar for webkit */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #cbd5e1;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #94a3b8;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-dark dark:text-white transition-colors duration-200">
+<div class="relative flex min-h-screen w-full flex-col overflow-x-hidden">
+<!-- Navigation -->
+<header class="sticky top-0 z-50 flex items-center justify-between border-b border-slate-200 bg-white/80 backdrop-blur-md px-6 py-4 lg:px-10 dark:border-slate-800 dark:bg-[#101e23]/80">
+<div class="flex items-center gap-3">
+<div class="flex h-8 w-8 items-center justify-center rounded-lg bg-primary text-white">
+<span class="material-symbols-outlined text-[20px]">security</span>
+</div>
+<h2 class="text-lg font-bold tracking-tight text-slate-900 dark:text-white">CyberSec Firm</h2>
+</div>
+<div class="hidden md:flex flex-1 justify-end gap-8 items-center">
+<nav class="flex items-center gap-8">
+<a class="text-sm font-medium text-slate-600 hover:text-primary transition-colors dark:text-slate-300 dark:hover:text-primary" href="#">Services</a>
+<a class="text-sm font-medium text-slate-600 hover:text-primary transition-colors dark:text-slate-300 dark:hover:text-primary" href="#">Methodology</a>
+<a class="text-sm font-medium text-slate-600 hover:text-primary transition-colors dark:text-slate-300 dark:hover:text-primary" href="#">About Us</a>
+<a class="text-sm font-medium text-primary dark:text-primary" href="#">Contact</a>
+</nav>
+<button class="flex h-10 items-center justify-center rounded-lg bg-slate-900 px-5 text-sm font-bold text-white transition-transform active:scale-95 dark:bg-white dark:text-slate-900">
+                    Client Portal
+                </button>
+</div>
+<!-- Mobile Menu Icon -->
+<button class="flex md:hidden text-slate-900 dark:text-white">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</header>
+<!-- Main Content -->
+<main class="flex-1 w-full max-w-[1280px] mx-auto p-4 md:p-8 lg:p-12">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-20">
+<!-- Left Column: Context & Info -->
+<div class="lg:col-span-5 flex flex-col gap-8 pt-4 lg:pt-10">
+<!-- Heading Section -->
+<div class="flex flex-col gap-4">
+<div class="inline-flex items-center gap-2 self-start rounded-full bg-blue-50 px-3 py-1 text-xs font-bold text-primary dark:bg-primary/10">
+<span class="relative flex h-2 w-2">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2 w-2 bg-primary"></span>
+</span>
+                            Accepting New Projects
+                        </div>
+<h1 class="text-4xl md:text-5xl font-black leading-tight tracking-tight text-slate-900 dark:text-white">
+                            Secure Your <br/><span class="text-primary">Infrastructure</span>
+</h1>
+<p class="text-lg text-slate-600 dark:text-slate-400 max-w-md">
+                            Our Red Team operates with surgical precision. Reach out for a confidential consultation on your security posture.
+                        </p>
+</div>
+<!-- Contact Details Grid -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-y-8 border-t border-slate-200 py-8 dark:border-slate-800">
+<div class="flex flex-col gap-2">
+<div class="flex items-center gap-2 text-primary mb-1">
+<span class="material-symbols-outlined text-[20px]">mail</span>
+<span class="text-sm font-bold uppercase tracking-wider text-slate-400 dark:text-slate-500">Email Support</span>
+</div>
+<p class="text-base font-medium text-slate-900 dark:text-white">security@firmname.com</p>
+<p class="text-sm text-slate-500">PGP Key available on request</p>
+</div>
+<div class="flex flex-col gap-2">
+<div class="flex items-center gap-2 text-primary mb-1">
+<span class="material-symbols-outlined text-[20px]">call</span>
+<span class="text-sm font-bold uppercase tracking-wider text-slate-400 dark:text-slate-500">Secure Line</span>
+</div>
+<p class="text-base font-medium text-slate-900 dark:text-white">+1 (555) 019-2834</p>
+<p class="text-sm text-slate-500">Mon-Fri, 09:00 - 18:00 EST</p>
+</div>
+<div class="flex flex-col gap-2 sm:col-span-2">
+<div class="flex items-center gap-2 text-primary mb-1">
+<span class="material-symbols-outlined text-[20px]">location_on</span>
+<span class="text-sm font-bold uppercase tracking-wider text-slate-400 dark:text-slate-500">Headquarters</span>
+</div>
+<p class="text-base font-medium text-slate-900 dark:text-white">123 Cyber Plaza, Tech District</p>
+<p class="text-sm text-slate-500">San Francisco, CA 94107</p>
+</div>
+</div>
+<!-- Map Visualization Placeholder -->
+<div class="relative h-48 w-full overflow-hidden rounded-2xl bg-slate-100 border border-slate-200 dark:bg-slate-800 dark:border-slate-700 shadow-inner group">
+<img alt="Abstract map showing network connections and security nodes in a city" class="h-full w-full object-cover opacity-60 grayscale transition-all duration-500 group-hover:grayscale-0 group-hover:scale-105" data-location="San Francisco" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA16oirP_VIK4Bi6r_KoMgxqBn4SkO9vJq2VpAVc2NlKUkTCthuqFt8XZ_i23tWI4DuxCWH47DErAan5jwLgKADTC8ajro98yu36gqNgUYeCh7d5iTWVPhzXzrxpzJ7EnvqpKer_RXDhLiKbFVZjCjCDAh6m451-oDigI9c0VheXPp2Tg85DAIdkOOqjtqK9fi39DtcZSmkUMeNG0oFkICzz7we7euoii2jpO3mae2ecCZbzFJOPiyz4zWLEze6wEihL0GgrFIWRg4"/>
+<div class="absolute inset-0 flex items-center justify-center bg-slate-900/10">
+<button class="bg-white/90 backdrop-blur text-slate-900 px-4 py-2 rounded-lg text-sm font-bold shadow-sm hover:bg-white transition-colors">
+                                View on Maps
+                           </button>
+</div>
+</div>
+</div>
+<!-- Right Column: Form -->
+<div class="lg:col-span-7 flex flex-col">
+<div class="bg-white rounded-2xl p-6 md:p-10 shadow-xl shadow-slate-200/50 border border-slate-100 dark:bg-[#182d34] dark:border-slate-700 dark:shadow-none h-full">
+<div class="mb-8">
+<h3 class="text-2xl font-bold text-slate-900 dark:text-white">Initiate Request</h3>
+<p class="text-slate-500 mt-2">Fill out the form below. All communications are encrypted.</p>
+</div>
+<form class="flex flex-col gap-6">
+<!-- Row 1 -->
+<div class="flex flex-col md:flex-row gap-6">
+<label class="flex flex-col flex-1 gap-2">
+<span class="text-sm font-semibold text-slate-700 dark:text-slate-300">Full Name</span>
+<div class="relative">
+<input class="w-full h-12 rounded-lg border border-slate-300 bg-slate-50 px-4 text-base text-slate-900 placeholder:text-slate-400 focus:border-primary focus:bg-white focus:outline-none focus:ring-1 focus:ring-primary transition-all dark:bg-slate-900/50 dark:border-slate-600 dark:text-white" placeholder="John Doe" type="text"/>
+<span class="material-symbols-outlined absolute right-4 top-3 text-slate-400 pointer-events-none text-[20px]">person</span>
+</div>
+</label>
+<label class="flex flex-col flex-1 gap-2">
+<span class="text-sm font-semibold text-slate-700 dark:text-slate-300">Work Email</span>
+<div class="relative">
+<input class="w-full h-12 rounded-lg border border-slate-300 bg-slate-50 px-4 text-base text-slate-900 placeholder:text-slate-400 focus:border-primary focus:bg-white focus:outline-none focus:ring-1 focus:ring-primary transition-all dark:bg-slate-900/50 dark:border-slate-600 dark:text-white" placeholder="name@company.com" type="email"/>
+<span class="material-symbols-outlined absolute right-4 top-3 text-slate-400 pointer-events-none text-[20px]">alternate_email</span>
+</div>
+</label>
+</div>
+<!-- Row 2 -->
+<div class="flex flex-col md:flex-row gap-6">
+<label class="flex flex-col flex-1 gap-2">
+<span class="text-sm font-semibold text-slate-700 dark:text-slate-300">Service Interest</span>
+<div class="relative">
+<select class="w-full h-12 appearance-none rounded-lg border border-slate-300 bg-slate-50 px-4 text-base text-slate-900 focus:border-primary focus:bg-white focus:outline-none focus:ring-1 focus:ring-primary transition-all dark:bg-slate-900/50 dark:border-slate-600 dark:text-white">
+<option disabled="" selected="" value="">Select a service</option>
+<option value="pentest">Network Penetration Testing</option>
+<option value="webapp">Web Application Assessment</option>
+<option value="redteam">Red Teaming &amp; Simulation</option>
+<option value="social">Social Engineering</option>
+<option value="audit">Compliance Audit</option>
+</select>
+<span class="material-symbols-outlined absolute right-4 top-3 text-slate-400 pointer-events-none text-[20px]">expand_more</span>
+</div>
+</label>
+<label class="flex flex-col flex-1 gap-2">
+<span class="text-sm font-semibold text-slate-700 dark:text-slate-300">Budget Range (USD)</span>
+<div class="relative">
+<select class="w-full h-12 appearance-none rounded-lg border border-slate-300 bg-slate-50 px-4 text-base text-slate-900 focus:border-primary focus:bg-white focus:outline-none focus:ring-1 focus:ring-primary transition-all dark:bg-slate-900/50 dark:border-slate-600 dark:text-white">
+<option disabled="" selected="" value="">Select range</option>
+<option value="10-25k">$10k - $25k</option>
+<option value="25-50k">$25k - $50k</option>
+<option value="50-100k">$50k - $100k</option>
+<option value="100k+">$100k+</option>
+</select>
+<span class="material-symbols-outlined absolute right-4 top-3 text-slate-400 pointer-events-none text-[20px]">attach_money</span>
+</div>
+</label>
+</div>
+<!-- Row 3: Textarea -->
+<label class="flex flex-col gap-2">
+<span class="text-sm font-semibold text-slate-700 dark:text-slate-300">Project Scope / Details</span>
+<textarea class="w-full rounded-lg border border-slate-300 bg-slate-50 px-4 py-3 text-base text-slate-900 placeholder:text-slate-400 focus:border-primary focus:bg-white focus:outline-none focus:ring-1 focus:ring-primary transition-all resize-none dark:bg-slate-900/50 dark:border-slate-600 dark:text-white" placeholder="Briefly describe your infrastructure and goals..." rows="4"></textarea>
+</label>
+<!-- Row 4: Checkbox -->
+<label class="flex items-center gap-3 cursor-pointer group">
+<div class="relative flex items-center">
+<input class="peer h-5 w-5 appearance-none rounded border border-slate-300 bg-white checked:border-primary checked:bg-primary transition-all dark:border-slate-600 dark:bg-slate-900/50" type="checkbox"/>
+<span class="material-symbols-outlined absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 text-[16px] text-white opacity-0 peer-checked:opacity-100">check</span>
+</div>
+<span class="text-sm text-slate-600 group-hover:text-slate-900 dark:text-slate-400 dark:group-hover:text-slate-200">Request Non-Disclosure Agreement (NDA) before discussion</span>
+</label>
+<!-- Action -->
+<div class="mt-4">
+<button class="group flex h-14 w-full items-center justify-center gap-3 rounded-lg bg-primary px-8 text-base font-bold text-white shadow-lg shadow-blue-500/30 transition-all hover:bg-blue-400 hover:shadow-blue-500/40 active:scale-[0.99] dark:shadow-none" type="button">
+<span>Initiate Secure Contact</span>
+<span class="material-symbols-outlined transition-transform group-hover:translate-x-1">arrow_forward</span>
+</button>
+<p class="mt-4 text-center text-xs text-slate-400">
+                                    By submitting this form, you acknowledge our <a class="underline hover:text-primary" href="#">Privacy Policy</a> and <a class="underline hover:text-primary" href="#">Terms of Service</a>.
+                                </p>
+</div>
+</form>
+</div>
+</div>
+</div>
+</main>
+<!-- Minimal Footer -->
+<footer class="mt-12 w-full border-t border-slate-200 bg-white py-8 text-center text-sm text-slate-500 dark:border-slate-800 dark:bg-[#101e23] dark:text-slate-600">
+<p>© 2023 CyberSec Firm Inc. All rights reserved.</p>
+</footer>
+</div>
+</body></html>
